@@ -1,1 +1,1 @@
-Markdown==2.6.6
+Markdown==3.8.1
